@@ -1,0 +1,9 @@
+android_app {
+    name: "OpenWaveKeyboard",
+    srcs: ["src/**/*.kt"],
+    manifest: "AndroidManifest.xml",
+    resource_dirs: ["res"],
+    sdk_version: "current",
+    min_sdk_version: "33",
+    product_specific: true,
+}

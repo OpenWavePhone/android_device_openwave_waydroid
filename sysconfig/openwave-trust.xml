@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <unavailable-feature name="org.lineageos.trust" />
+    <component-override package="org.lineageos.lineageparts">
+        <component class=".trust.TrustPreferences" enabled="false" />
+        <component class=".trust.TrustOnBoardingActivity" enabled="false" />
+    </component-override>
+</config>

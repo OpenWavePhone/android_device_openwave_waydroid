@@ -1,0 +1,18 @@
+android_app {
+    name: "OpenLand",
+    srcs: ["src/**/*.java"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "33",
+    privileged: true,
+    product_specific: true,
+    required: ["privapp_permissions_com.openwave.openland"],
+}
+
+prebuilt_etc {
+    name: "privapp_permissions_com.openwave.openland",
+    sub_dir: "permissions",
+    product_specific: true,
+    src: "privapp-permissions-com.openwave.openland.xml",
+    filename_from_src: true,
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stock values-sw*dp folders define their own layout and win over values/ on wider screens; keep Back-only, centered. -->
+    <string name="config_navBarLayout" translatable="false">space[.5W];back[1WC];space[.5W]</string>
+</resources>

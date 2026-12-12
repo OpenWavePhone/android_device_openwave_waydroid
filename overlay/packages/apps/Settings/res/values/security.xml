@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_show_manage_trust_agents">false</bool>
+    <bool name="config_show_trust_agent_click_intent">false</bool>
+    <bool name="config_show_unlock_set_or_change">false</bool>
+</resources>
